@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>字體與主題設定 · 側邊欄版</title>
+<style>
+/* ===== 字體載入 ===== */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=Noto+Sans+TC:wght@400;700&display=swap');
+@font-face {
+  font-family: 'LXGW WenKai TC';
+  src: url('https://cdn.jsdelivr.net/gh/LxgwStack/lxgwwenkai-webfont@main/font/LXGWWenKai-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* ===== 12 套主題 ===== */
+:root { --fs: 18px; --lh: 1.8; --ps: 6px; }
+:root, [data-theme="auto"] { --bg:#faf9f6; --fg:#2a2a28; --accent:#b8552f; --card:#ffffff; --border:#e5e1d8; --muted:#8a8578; --chip:#f0ede4; }
+@media (prefers-color-scheme: dark) {
+  :root, [data-theme="auto"] { --bg:#1a1a18; --fg:#e8e6df; --accent:#d9794e; --card:#242422; --border:#3a3a36; --muted:#9a968a; --chip:#2e2e2b; }
+}
+[data-theme="parchment"] { --bg:#f4ecd8; --fg:#4a3a28; --accent:#a03621; --card:#fbf5e6; --border:#ddd0b4; --muted:#8f7c5e; --chip:#ead9b8; }
+[data-theme="eyecare"] { --bg:#eaf3e6; --fg:#26332a; --accent:#e07b1f; --card:#f4f9f0; --border:#c8dcc0; --muted:#6f8577; --chip:#d5e8cb; }
+[data-theme="sakura"] { --bg:#fdf1f3; --fg:#3a2a30; --accent:#2e8b57; --card:#fff7f8; --border:#f0d4dc; --muted:#a5788a; --chip:#f8e0e8; }
+[data-theme="morandi"] { --bg:#eeece9; --fg:#3c3a40; --accent:#6b5b95; --card:#f7f6f3; --border:#d8d4ce; --muted:#908a86; --chip:#e2dfe0; }
+[data-theme="deepsea"] { --bg:#0f2740; --fg:#dde8f2; --accent:#4da3d6; --card:#16324e; --border:#274a6e; --muted:#7d9ab5; --chip:#1d3d5c; }
+[data-theme="neon"] { --bg:#0c0a12; --fg:#e6e1f2; --accent:#ff3fb5; --card:#171226; --border:#382c56; --muted:#8b7fae; --chip:#241a3d; }
+[data-theme="iqsoo1"] { --bg:#f7f2e7; --fg:#3b3226; --accent:#b58a3c; --card:#fffaef; --border:#e6d9bf; --muted:#96876b; --chip:#efe4cb; }
+[data-theme="iqsoo2"] { --bg:#2a2018; --fg:#e9ddc8; --accent:#c08b4d; --card:#362a20; --border:#4c3c2a; --muted:#a3907a; --chip:#423226; }
+[data-theme="iqsoo3"] { --bg:#221d30; --fg:#ddd7ea; --accent:#9a86c9; --card:#2c2640; --border:#443a60; --muted:#8f86aa; --chip:#372f4e; }
+[data-theme="jedi1"] { --bg:#000000; --fg:#ffffff; --accent:#ffcc00; --card:#0a0a0a; --border:#444444; --muted:#aaaaaa; --chip:#1a1a1a; }
+[data-theme="jedi2"] { --bg:#e8e6df; --fg:#1a1a1a; --accent:#000000; --card:#f2f0e9; --border:#c4c1b6; --muted:#6a6a62; --chip:#d9d6cb; }
+
+/* ===== 四款字體 ===== */
+[data-font="serif"] { font-family: "Noto Serif TC","Source Han Serif TC","思源宋體",serif; }
+[data-font="kai"] { font-family: "LXGW WenKai TC","霞鶩文楷TC","芫荽","TW-Kai","DFKai-SB","KaiTi",serif; }
+[data-font="yanxi"] { font-family: "芫荽","TW-Kai","DFKai-SB","LXGW WenKai TC","霞鶩文楷TC","KaiTi",serif; }
+[data-font="sans"] { font-family: "Noto Sans TC","Source Han Sans TC","思源黑體","Microsoft YaHei","微軟正黑體",sans-serif; }
+
+/* ===== 版面：右側抽屜 ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--fg); font-size: var(--fs); line-height: var(--lh);
+  font-family: "Noto Sans TC","Microsoft YaHei",sans-serif; transition: background .25s, color .25s; }
+
+.main { max-width: 820px; margin: 0 auto; padding: 36px 28px 80px; }
+.main h1 { font-size: 1.3em; }
+.main .sub { color: var(--muted); font-size: .8em; margin-top: 4px; }
+.main p { margin-bottom: var(--ps); }
+.main .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 26px; margin-top: 18px; }
+.main .badge { display: inline-block; background: var(--chip); color: var(--muted); border-radius: 99px; padding: 2px 12px; font-size: .72em; margin-bottom: 16px; }
+.main .od { border: 1px solid var(--border); border-left: 4px solid #d33; border-radius: 10px; background: var(--chip); padding: 12px 16px; margin-top: 18px; font-size: .88em; }
+.main .od b { color: #d33; }
+
+/* 頂部列（模擬 dashi header：專案選單＋新建議題＋右側區隔設定鈕） */
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 60; display: flex; align-items: center;
+  padding: 10px 18px; background: var(--card); border-bottom: 1px solid var(--border); }
+.topbar .proj { font-size: 1.02em; font-weight: 600; letter-spacing: .03em; cursor: pointer; user-select: none; }
+.topbar .proj .caret { color: var(--muted); font-size: .8em; margin-left: 4px; }
+.topbar .right { margin-left: auto; display: flex; align-items: center; gap: 16px; }
+.topbar .plus { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--border);
+  background: var(--chip); color: var(--fg); font-size: 17px; cursor: pointer; line-height: 1;
+  display: flex; align-items: center; justify-content: center; }
+.topbar .plus:hover { color: var(--accent); border-color: var(--accent); }
+.topbar .sep { width: 1px; height: 22px; background: var(--border); }
+.topbar .setbtn { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--chip); color: var(--fg); font-size: 15px; cursor: pointer; line-height: 1;
+  display: flex; align-items: center; justify-content: center; }
+.topbar .setbtn:hover, body:not(.drawer-closed) .topbar .setbtn { color: var(--accent); border-color: var(--accent); }
+body { padding-top: 52px; }
+
+/* 側邊抽屜 */
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: 380px; z-index: 50;
+  background: var(--card); border-left: 1px solid var(--border); padding: 26px 24px 40px;
+  overflow-y: auto; transition: transform .25s ease, width .2s; box-shadow: -8px 0 30px rgba(0,0,0,.12); }
+body.drawer-closed .drawer { transform: translateX(100%); }
+.drawer .dh { display: flex; justify-content: space-between; align-items: baseline; }
+.drawer h2 { font-size: 1.15em; letter-spacing: .05em; }
+.drawer .dh .x { cursor: pointer; color: var(--muted); font-size: 1.2em; line-height: 1; padding: 2px 8px; border-radius: 6px; }
+.drawer .dh .x:hover { color: var(--accent); }
+.drawer .tag { color: var(--muted); font-size: .76em; margin: 2px 0 18px; }
+.drawer section { margin-bottom: 22px; }
+.drawer h3 { font-size: .95em; color: var(--accent); margin-bottom: 6px; letter-spacing: .04em; }
+.drawer .hint { color: var(--muted); font-size: .72em; margin-bottom: 10px; }
+
+select { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--chip); color: var(--fg); font-size: .88em; outline: none; }
+select:focus { border-color: var(--accent); }
+
+/* 預覽卡（緊湊版） */
+.pv { margin-top: 10px; border: 1px solid var(--border); border-radius: 12px; padding: 14px 12px 12px;
+  text-align: center; background: var(--chip); }
+.pv .pv-aa { font-size: 1.5em; font-weight: 600; line-height: 1.2; }
+.pv .pv-n { font-size: .74em; color: var(--muted); margin-top: 3px; }
+.pv .pv-sw { display: flex; gap: 5px; justify-content: center; margin-top: 8px; }
+.pv .sw { width: 15px; height: 15px; border-radius: 50%; border: 1px solid rgba(128,128,128,.35); }
+
+/* 排版：兩列格 */
+.typo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin-top: 4px; }
+.typo .full { grid-column: 1 / -1; }
+.typo label { display: flex; justify-content: space-between; font-size: .78em; color: var(--muted); margin-bottom: 4px; }
+.typo label output { color: var(--accent); font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--accent); height: 22px; }
+
+.reset { margin-top: 6px; background: none; border: 1px solid var(--border); color: var(--muted);
+  border-radius: 8px; padding: 7px 16px; font-size: .78em; cursor: pointer; }
+.reset:hover { color: var(--accent); border-color: var(--accent); }
+
+.toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); background: var(--accent); color: var(--bg);
+  border-radius: 99px; padding: 7px 18px; font-size: .8em; opacity: 0; pointer-events: none; transition: opacity .3s; z-index: 70; }
+.toast.show { opacity: .95; }
+</style>
+</head>
+<body>
+<div class="main">
+  <h1>追帳儀表板 · 預覽區</h1>
+  <div class="sub">右上面板鈕開「閱讀設定」；所有調整即時生效、自動存檔。本頁文字全部跟著設定走。</div>
+  <div class="panel">
+    <span class="badge">預覽——文字區</span>
+    <p>追帳儀表板的第一性原理只有一句：<b>對話會蒸發，所以帳要落在檔裏、喚醒要掛在排程上。</b>這個樣本本身也是那句話的一次實踐——你現在動的每一項設定，都立刻寫進 localStorage；頁面重新整理、甚至明天換一顆喚醒進來，設定都還在。</p>
+    <p>債的語意有四條：活債掃兩個檔、銷的權威是 closed_at、沉澱檔裏沒有 closed_at 的行照樣是活債、逾期不等於結案。把這四條搬進畫面之後，「逾期」不是一個狀態值，而是一個導出判斷——deadline 已過而且還沒有 closed_at。匯出層算它，畫面畫它。</p>
+    <div class="od"><b>逾期紅閃樣本</b>：D-20261216-195447-0167 → 187｜期限 19:54｜<b>已逾期 0 天</b>（靜態展示，紅邊與字重隨主題 accent 連動）</div>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="proj">所有專案<span class="caret">∨</span></div>
+  <div class="right">
+    <button class="plus" id="plusBtn" title="新建議題">＋</button>
+    <span class="sep"></span>
+    <button class="setbtn" id="setbtn" title="閱讀設定（展開側邊欄）">☰</button>
+  </div>
+</header>
+
+<aside class="drawer" id="drawer">
+  <div class="dh"><h2>閱讀設定</h2><span class="x" id="close">✕</span></div>
+  <div class="tag">即時預覽，自動存檔，跨裝置共用（樣本版：共用尚未連接）</div>
+
+  <section>
+    <h3>主題配色</h3>
+    <div class="hint">下拉選主題，下方即時顯示該主題預覽。</div>
+    <select id="themeSel"></select>
+    <div class="pv" id="themePv">
+      <div class="pv-aa" id="tpAa">Aa 春</div>
+      <div class="pv-n" id="tpN"></div>
+      <div class="pv-sw" id="tpSw"></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>字體</h3>
+    <div class="hint">四款繁體中文字型，載入失敗自動退到本機相近字型。</div>
+    <select id="fontSel"></select>
+    <div class="pv" id="fontPv">
+      <div class="pv-aa" id="fpName">春山煙雨</div>
+      <div class="pv-n" id="fpDesc"></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>排版</h3>
+    <div class="typo">
+      <div class="full">
+        <label for="fs">字級 <output id="fsv">18px</output></label>
+        <input type="range" id="fs" min="14" max="40" step="1" value="18">
+      </div>
+      <div>
+        <label for="lh">行高 <output id="lhv">1.80</output></label>
+        <input type="range" id="lh" min="1.2" max="2.4" step="0.05" value="1.8">
+      </div>
+      <div>
+        <label for="ps">段落間距 <output id="psv">6px</output></label>
+        <input type="range" id="ps" min="0" max="16" step="1" value="6">
+      </div>
+      <div class="full">
+        <label for="dw">側邊欄寬度 <output id="dwv">360px</output></label>
+        <input type="range" id="dw" min="280" max="520" step="10" value="360">
+      </div>
+    </div>
+    <button class="reset" id="reset">恢復預設</button>
+  </section>
+</aside>
+
+<div class="toast" id="toast">已存檔</div>
+
+<script>
+const THEMES = [
+  { id:"auto",      name:"自動跟隨系統", sw:["#faf9f6","#2a2a28","#b8552f"] },
+  { id:"parchment", name:"羊皮紙＋復古紅", sw:["#f4ecd8","#4a3a28","#a03621"] },
+  { id:"eyecare",   name:"護眼綠＋暖陽橘", sw:["#eaf3e6","#26332a","#e07b1f"] },
+  { id:"sakura",    name:"櫻花雪＋青蔥綠", sw:["#fdf1f3","#3a2a30","#2e8b57"] },
+  { id:"morandi",   name:"莫蘭迪灰＋蔦尾紫", sw:["#eeece9","#3c3a40","#6b5b95"] },
+  { id:"deepsea",   name:"深海藍", sw:["#0f2740","#dde8f2","#4da3d6"] },
+  { id:"neon",      name:"極緻黑＋霓虹", sw:["#0c0a12","#e6e1f2","#ff3fb5"] },
+  { id:"iqsoo1",    name:"Iqsoo-1 羊脂玉白", sw:["#f7f2e7","#3b3226","#b58a3c"] },
+  { id:"iqsoo2",    name:"Iqsoo-2 深木暗褐", sw:["#2a2018","#e9ddc8","#c08b4d"] },
+  { id:"iqsoo3",    name:"Iqsoo-3 靜謐微紫", sw:["#221d30","#ddd7ea","#9a86c9"] },
+  { id:"jedi1",     name:"Jedi-1 高對比黑", sw:["#000000","#ffffff","#ffcc00"] },
+  { id:"jedi2",     name:"Jedi-2 電子紙墨", sw:["#e8e6df","#1a1a1a","#000000"] },
+];
+const FONTS = [
+  { id:"serif",  desc:"思源宋體｜明體，長篇首選" },
+  { id:"kai",    desc:"霞鶩文楷TC｜楷體，傳承字形" },
+  { id:"yanxi",  desc:"芫荽｜楷體，台灣教育標準字體" },
+  { id:"sans",   desc:"思源黑體｜黑體，螢幕可讀性佳" },
+];
+const KEY = "traceboard-settings-sample-v2";
+const def = { theme:"auto", font:"sans", fs:18, lh:1.8, ps:6, drawer:true, width:360 };
+let st = { ...def };
+
+const $ = id => document.getElementById(id);
+const themeSel = $("themeSel"), fontSel = $("fontSel");
+
+THEMES.forEach(t => { const o = document.createElement("option"); o.value = t.id; o.textContent = t.name; themeSel.appendChild(o); });
+FONTS.forEach(f => { const o = document.createElement("option"); o.value = f.id; o.textContent = "春山煙雨 · " + f.desc.split("｜")[0]; fontSel.appendChild(o); });
+
+function render() {
+  document.body.dataset.theme = st.theme;
+  document.body.dataset.font = st.font;
+  document.documentElement.style.setProperty("--fs", st.fs + "px");
+  document.documentElement.style.setProperty("--lh", st.lh);
+  document.documentElement.style.setProperty("--ps", st.ps + "px");
+  document.body.classList.toggle("drawer-closed", !st.drawer);
+
+  // 主題下拉＋預覽卡（預覽卡用自己的色，不受當前頁面主題影響）
+  themeSel.value = st.theme;
+  const t = THEMES.find(x => x.id === st.theme) || THEMES[0];
+  $("tpN").textContent = t.name;
+  $("tpSw").innerHTML = t.sw.map(c => `<span class="sw" style="background:${c}"></span>`).join("");
+  const pv = $("themePv");
+  pv.style.background = t.sw[0]; pv.style.color = t.sw[1];
+  pv.style.borderColor = t.sw.length > 2 ? t.sw[2] : t.sw[1];
+
+  // 字體下拉＋預覽卡（用該字體渲染「春山煙雨」）
+  fontSel.value = st.font;
+  const f = FONTS.find(x => x.id === st.font) || FONTS[0];
+  $("fpName").textContent = "春山煙雨";
+  $("fpDesc").textContent = f.desc;
+  $("fpName").style.fontFamily = getComputedStyle(document.body).fontFamily;
+  $("fontPv").style.fontFamily = "";
+
+  $("fs").value = st.fs; $("fsv").textContent = st.fs + "px";
+  $("lh").value = st.lh; $("lhv").textContent = Number(st.lh).toFixed(2);
+  $("ps").value = st.ps; $("psv").textContent = st.ps + "px";
+  $("dw").value = st.width; $("dwv").textContent = st.width + "px";
+  $("drawer").style.width = st.width + "px";
+}
+function apply(patch, quiet) {
+  st = { ...st, ...patch };
+  try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+  render();
+  if (!quiet) {
+    const el = $("toast"); el.textContent = "已存檔";
+    el.classList.add("show"); clearTimeout(apply._t);
+    apply._t = setTimeout(() => el.classList.remove("show"), 900);
+  }
+}
+themeSel.onchange = e => apply({ theme: e.target.value });
+fontSel.onchange = e => apply({ font: e.target.value });
+$("fs").oninput = e => apply({ fs: +e.target.value });
+$("lh").oninput = e => apply({ lh: +e.target.value });
+$("ps").oninput = e => apply({ ps: +e.target.value });
+$("dw").oninput = e => apply({ width: +e.target.value });
+$("reset").onclick = () => apply({ ...def, drawer: st.drawer }, true);
+$("setbtn").onclick = () => apply({ drawer: !st.drawer }, true);
+$("close").onclick = () => apply({ drawer: false }, true);
+
+try {
+  const saved = JSON.parse(localStorage.getItem(KEY) || "null");
+  if (saved && saved.theme) st = { ...def, ...saved };
+} catch (e) {}
+render();
+
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+  if (st.theme === "auto") render();
+});
+</script>
+</body>
+</html>

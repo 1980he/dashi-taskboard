@@ -1,0 +1,638 @@
+{
+ "pairs_total": 705,
+ "replay_exact": 635,
+ "replay_mismatch": 70,
+ "mismatches": [
+  {
+   "rel": "integrations/deepseek-harness/client.js",
+   "ln": 98,
+   "old": "\"刷新\",",
+   "new": "\"重新整理\",",
+   "replay": "\"重新\",",
+   "s2twp_bare": "\"重新整理\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "raw_create.json",
+   "ln": 1,
+   "old": "{\"task\":{\"id\":\"d45776bc-0966-412a-911b-e9e8c2d049e7\",\"identifier\":\"LOCAL-7\",\"projectId\":\"local\",\"title\":\"DEMO-7 canceled",
+   "new": "{\"task\":{\"id\":\"3fb16baf-fc53-4594-bcfb-00b3c92877dd\",\"identifier\":\"LOCAL-7\",\"projectId\":\"local\",\"title\":\"DEMO-7 canceled",
+   "replay": "{\"task\":{\"id\":\"d45776bc-0966-412a-911b-e9e8c2d049e7\",\"identifier\":\"LOCAL-7\",\"projectId\":\"local\",\"title\":\"DEMO-7 canceled",
+   "s2twp_bare": "{\"task\":{\"id\":\"d45776bc-0966-412a-911b-e9e8c2d049e7\",\"identifier\":\"LOCAL-7\",\"projectId\":\"local\",\"title\":\"DEMO-7 canceled",
+   "reason": "人工覆寫（s2twp 裸轉≠現況）"
+  },
+  {
+   "rel": "raw_list.json",
+   "ln": 1,
+   "old": "{\"tasks\":[{\"id\":\"91ae85ad-3b2d-4850-a54e-acf72da75840\",\"identifier\":\"LOCAL-2\",\"projectId\":\"local\",\"title\":\"DEMO-2 todo 債",
+   "new": "{\"tasks\":[{\"id\":\"26ed8e3c-fff4-4a2e-9eb7-68b50debff3e\",\"identifier\":\"LOCAL-1\",\"projectId\":\"local\",\"title\":\"DEMO-1 backlo",
+   "replay": "{\"tasks\":[{\"id\":\"91ae85ad-3b2d-4850-a54e-acf72da75840\",\"identifier\":\"LOCAL-2\",\"projectId\":\"local\",\"title\":\"DEMO-2 todo 債",
+   "s2twp_bare": "{\"tasks\":[{\"id\":\"91ae85ad-3b2d-4850-a54e-acf72da75840\",\"identifier\":\"LOCAL-2\",\"projectId\":\"local\",\"title\":\"DEMO-2 todo 債",
+   "reason": "人工覆寫（s2twp 裸轉≠現況）"
+  },
+  {
+   "rel": "server/app.mjs",
+   "ln": 2012,
+   "old": "\"Jira 连接当前仅支持本地数据模式，请先退出云端协作模式\",",
+   "new": "\"Jira 連線當前僅支援本地資料模式，請先退出雲端協作模式\",",
+   "replay": "\"Jira 連線當前僅支援本機使資料模式，請先退出雲端協作模式\",",
+   "s2twp_bare": "\"Jira 連線當前僅支援本地資料模式，請先退出雲端協作模式\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/app.mjs",
+   "ln": 2356,
+   "old": "\"Jira 标签目录由同步管理，不能在 Taskboard 中删除\",",
+   "new": "\"Jira 標籤目錄由同步管理，不能在 Taskboard 中刪除\",",
+   "replay": "\"Jira 標籤錄由同步管理，不能在 Taskboard 中刪除\",",
+   "s2twp_bare": "\"Jira 標籤目錄由同步管理，不能在 Taskboard 中刪除\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/app.mjs",
+   "ln": 2505,
+   "old": "\"请在 Jira 中新建议题，Taskboard 当前只同步已分配给你的任务\",",
+   "new": "\"請在 Jira 中新建議題，Taskboard 當前只同步已分配給你的任務\",",
+   "replay": "\"請在 Jira 中新建議題，Taskboard 當前隻同步已分配給你的任務\",",
+   "s2twp_bare": "\"請在 Jira 中新建議題，Taskboard 當前只同步已分配給你的任務\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/app.mjs",
+   "ln": 2903,
+   "old": "\"本地任务不能移入 Jira 同步项目\",",
+   "new": "\"本地任務不能移入 Jira 同步專案\",",
+   "replay": "\"本機使任務不能移入 Jira 同步專案\",",
+   "s2twp_bare": "\"本地任務不能移入 Jira 同步專案\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/app.mjs",
+   "ln": 2918,
+   "old": "throw new ApiError(409, \"JIRA_PROJECT_MOVE_UNAVAILABLE\", \"Jira 任务不能移到本地项目\");",
+   "new": "throw new ApiError(409, \"JIRA_PROJECT_MOVE_UNAVAILABLE\", \"Jira 任務不能移到本地專案\");",
+   "replay": "throw new ApiError(409, \"JIRA_PROJECT_MOVE_UNAVAILABLE\", \"Jira 任務不能移到本機使專案\");",
+   "s2twp_bare": "throw new ApiError(409, \"JIRA_PROJECT_MOVE_UNAVAILABLE\", \"Jira 任務不能移到本地專案\");",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-config.mjs",
+   "ln": 19,
+   "old": "\"Jira 地址必须使用 http 或 https，且不能包含账号、查询参数或片段\",",
+   "new": "\"Jira 地址必須使用 http 或 https，且不能包含賬號、查詢引數或片段\",",
+   "replay": "\"Jira 機使址必須使用 http 或 https，且不能包含賬號、查詢引數或片段\",",
+   "s2twp_bare": "\"Jira 地址必須使用 http 或 https，且不能包含賬號、查詢引數或片段\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-config.mjs",
+   "ln": 26,
+   "old": "throw new JiraConfigError(\"INVALID_JIRA_URL\", \"Jira 地址无效\");",
+   "new": "throw new JiraConfigError(\"INVALID_JIRA_URL\", \"Jira 地址無效\");",
+   "replay": "throw new JiraConfigError(\"INVALID_JIRA_URL\", \"Jira 機使址無效\");",
+   "s2twp_bare": "throw new JiraConfigError(\"INVALID_JIRA_URL\", \"Jira 地址無效\");",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-config.mjs",
+   "ln": 37,
+   "old": "\"Jira 地址必须使用 http 或 https，且不能包含账号、查询参数或片段\",",
+   "new": "\"Jira 地址必須使用 http 或 https，且不能包含賬號、查詢引數或片段\",",
+   "replay": "\"Jira 機使址必須使用 http 或 https，且不能包含賬號、查詢引數或片段\",",
+   "s2twp_bare": "\"Jira 地址必須使用 http 或 https，且不能包含賬號、查詢引數或片段\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-config.mjs",
+   "ln": 53,
+   "old": "\"Jira 用户名不能为空、不能包含冒号，且不能超过 254 个字符\",",
+   "new": "\"Jira 使用者名稱不能為空、不能包含冒號，且不能超過 254 個字元\",",
+   "replay": "\"Jira 用者名不能為空、不能包含冒號，且不能超過 254 個字元\",",
+   "s2twp_bare": "\"Jira 使用者名稱不能為空、不能包含冒號，且不能超過 254 個字元\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-config.mjs",
+   "ln": 117,
+   "old": "throw new JiraConfigError(\"INVALID_JIRA_CONFIG\", \"Jira 配置缺少用户显示名称\");",
+   "new": "throw new JiraConfigError(\"INVALID_JIRA_CONFIG\", \"Jira 配置缺少使用者顯示名稱\");",
+   "replay": "throw new JiraConfigError(\"INVALID_JIRA_CONFIG\", \"Jira 配置缺少用者顯示名稱\");",
+   "s2twp_bare": "throw new JiraConfigError(\"INVALID_JIRA_CONFIG\", \"Jira 配置缺少使用者顯示名稱\");",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 184,
+   "old": "timedOut ? \"连接 Jira 超时\" : \"无法连接 Jira，请检查地址和内网连接\",",
+   "new": "timedOut ? \"連線 Jira 超時\" : \"無法連線 Jira，請檢查地址和內網連線\",",
+   "replay": "timedOut ? \"連線 Jira 超時\" : \"無法連線 Jira，請檢查機使址和內網連線\",",
+   "s2twp_bare": "timedOut ? \"連線 Jira 超時\" : \"無法連線 Jira，請檢查地址和內網連線\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 193,
+   "old": "\"Jira 登录失败，请检查用户名、密码、Basic Auth 或 CAPTCHA 状态\",",
+   "new": "\"Jira 登入失敗，請檢查使用者名稱、密碼、Basic Auth 或 CAPTCHA 狀態\",",
+   "replay": "\"Jira 登入失敗，請檢查用者名、密碼、Basic Auth 或 CAPTCHA 狀態\",",
+   "s2twp_bare": "\"Jira 登入失敗，請檢查使用者名稱、密碼、Basic Auth 或 CAPTCHA 狀態\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 197,
+   "old": "throw new ApiError(400, \"JIRA_REDIRECT\", \"Jira 地址发生重定向，请填写最终访问地址\");",
+   "new": "throw new ApiError(400, \"JIRA_REDIRECT\", \"Jira 地址發生重定向，請填寫最終訪問地址\");",
+   "replay": "throw new ApiError(400, \"JIRA_REDIRECT\", \"Jira 機使址傳生重定向，請填寫最終訪問機使址\");",
+   "s2twp_bare": "throw new ApiError(400, \"JIRA_REDIRECT\", \"Jira 地址發生重定向，請填寫最終訪問地址\");",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 210,
+   "old": "throw new ApiError(502, \"INVALID_JIRA_RESPONSE\", \"Jira 返回了无效的 JSON 数据\");",
+   "new": "throw new ApiError(502, \"INVALID_JIRA_RESPONSE\", \"Jira 返回了無效的 JSON 資料\");",
+   "replay": "throw new ApiError(502, \"INVALID_JIRA_RESPONSE\", \"Jira 返回瞭無效的 JSON 資料\");",
+   "s2twp_bare": "throw new ApiError(502, \"INVALID_JIRA_RESPONSE\", \"Jira 返回了無效的 JSON 資料\");",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 267,
+   "old": "\"当前 Jira 地址指向了另一个实例，请重新连接后再操作\",",
+   "new": "\"當前 Jira 地址指向了另一個例項，請重新連線後再操作\",",
+   "replay": "\"當前 Jira 機使址指向瞭另一個例，請重新連線後再操作\",",
+   "s2twp_bare": "\"當前 Jira 地址指向了另一個例項，請重新連線後再操作\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 399,
+   "old": "\"请先使用原 Jira 地址完成配置升级，再修改地址\",",
+   "new": "\"請先使用原 Jira 地址完成配置升級，再修改地址\",",
+   "replay": "\"請先使用原 Jira 機使址完成配置升順序，再修改機使址\",",
+   "s2twp_bare": "\"請先使用原 Jira 地址完成配置升級，再修改地址\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/jira-integration.mjs",
+   "ln": 413,
+   "old": "\"修改 Jira 地址或用户名时必须重新输入密码\",",
+   "new": "\"修改 Jira 地址或使用者名稱時必須重新輸入密碼\",",
+   "replay": "\"修改 Jira 機使址或用者名時必須重新輸入密碼\",",
+   "s2twp_bare": "\"修改 Jira 地址或使用者名稱時必須重新輸入密碼\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "server/project-summary.mjs",
+   "ln": 42,
+   "old": "\"要求：只输出一段 60 至 120 字的简体中文；直接说明当前进展、主要风险或阻碍、下一步重点；不要使用标题、列表或 Markdown；不要调用工具。\",",
+   "new": "\"要求：只輸出一段 60 至 120 字的簡體中文；直接說明當前進展、主要風險或阻礙、下一步重點；不要使用標題、列表或 Markdown；不要呼叫工具。\",",
+   "replay": "\"要求：隻輸出一段 60 至 120 字的簡體中文；直接說明當前進展、主要風險或阻礙、下一步重點；不要使用標題、列表或 Markdown；不要呼叫工具。\",",
+   "s2twp_bare": "\"要求：只輸出一段 60 至 120 字的簡體中文；直接說明當前進展、主要風險或阻礙、下一步重點；不要使用標題、列表或 Markdown；不要呼叫工具。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 100,
+   "old": "\"从返回的 todo 中只选择依赖已完成的议题：relations.blockedBy 为空，或其中每个依赖的 status 都严格等于 done。无依赖的 todo 仍可并行处理。若有 todo 但全部被未完成依赖阻塞，本轮直接结束，不暂",
+   "new": "\"從返回的 todo 中只選擇依賴已完成的議題：relations.blockedBy 為空，或其中每個依賴的 status 都嚴格等於 done。無依賴的 todo 仍可並行處理。若有 todo 但全部被未完成依賴阻塞，本輪直接結束，不暫",
+   "replay": "\"從返回的 todo 中隻選擇依賴已完成的議題：relations.blockedBy 為空，或其中每個依賴的 status 都嚴格等於 done。無依賴的 todo 仍可並行處理。若有 todo 但全部被未完成依賴阻塞，本輪直接結束，不暫",
+   "s2twp_bare": "\"從返回的 todo 中只選擇依賴已完成的議題：relations.blockedBy 為空，或其中每個依賴的 status 都嚴格等於 done。無依賴的 todo 仍可並行處理。若有 todo 但全部被未完成依賴阻塞，本輪直接結束，不暫",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 102,
+   "old": "\"每次仅处理一个符合依赖条件的 todo：选定后先用 issue get 读取最新议题内容，并用 comment list 读取全部评论。根据描述和最新评论判断是否允许开始；若其中写明等待、暂不执行或当前不应开始，立即跳过并报告，不改状态。",
+   "new": "\"每次僅處理一個符合依賴條件的 todo：選定後先用 issue get 讀取最新議題內容，並用 comment list 讀取全部評論。根據描述和最新評論判斷是否允許開始；若其中寫明等待、暫不執行或當前不應開始，立即跳過並報告，不改狀態。",
+   "replay": "\"每次僅處理一個元合依賴條件的 todo：選定後先用 issue get 讀取最新議題內容，並用 comment list 讀取全部評論。根據描述和最新評論判斷是否允許開始；若其中寫明等待、暫不執行或當前不應開始，立即跳過並報告，不改狀態。",
+   "s2twp_bare": "\"每次僅處理一個符合依賴條件的 todo：選定後先用 issue get 讀取最新議題內容，並用 comment list 讀取全部評論。根據描述和最新評論判斷是否允許開始；若其中寫明等待、暫不執行或當前不應開始，立即跳過並報告，不改狀態。",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 107,
+   "old": "`本自动化仅在本机作为任务面板控制器运行；实际开发必须派发到 Codex SSH 远程项目。导入项目的基础 identity 是 projectId=${JSON.stringify(request.codexProjectId)}、hos",
+   "new": "`本自動化僅在本機作為任務面板控制器執行；實際開發必須派發到 Codex SSH 遠端專案。匯入專案的基礎 identity 是 projectId=${JSON.stringify(request.codexProjectId)}、hos",
+   "replay": "`本自動化僅在本機作為任務面板控制器執行；實際開發必須派傳到 Codex SSH 遠端專案。匯入專案的基礎 identity 是 projectId=${JSON.stringify(request.codexProjectId)}、hos",
+   "s2twp_bare": "`本自動化僅在本機作為任務面板控制器執行；實際開發必須派發到 Codex SSH 遠端專案。匯入專案的基礎 identity 是 projectId=${JSON.stringify(request.codexProjectId)}、hos",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 109,
+   "old": "\"先检查 issue get 的 projectId、version、status、archivedAt、threadId 和 threadBinding。完整 threadBinding 包含 threadId、codexProjectI",
+   "new": "\"先檢查 issue get 的 projectId、version、status、archivedAt、threadId 和 threadBinding。完整 threadBinding 包含 threadId、codexProjectI",
+   "replay": "\"先檢查 issue get 的 projectId、version、status、archivedAt、threadId 和 threadBinding。完整 threadBinding 包含 threadId、codexProjectI",
+   "s2twp_bare": "\"先檢查 issue get 的 projectId、version、status、archivedAt、threadId 和 threadBinding。完整 threadBinding 包含 threadId、codexProjectI",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 110,
+   "old": "`未绑定议题必须先从上述精确远程项目映射解析 actualTarget。若 developmentContext.type 是 worktree，只保留 codexProjectKind=\"remote\"、codexHostId=${JSO",
+   "new": "`未繫結議題必須先從上述精確遠端專案對映解析 actualTarget。若 developmentContext.type 是 worktree，只保留 codexProjectKind=\"remote\"、codexHostId=${JSO",
+   "replay": "`未繫結議題必須先從上述精確遠端專案對對映解析 actualTarget。若 developmentContext.type 是 worktree，隻儲留 codexProjectKind=\"remote\"、codexHostId=${JS",
+   "s2twp_bare": "`未繫結議題必須先從上述精確遠端專案對映解析 actualTarget。若 developmentContext.type 是 worktree，只保留 codexProjectKind=\"remote\"、codexHostId=${JSO",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 111,
+   "old": "\"确认允许开始后，只有未绑定且仍为未归档 todo 的议题才可在读取代码、下载附件、分析或实施前，由当前本地控制器使用刚读取的 version 移到 in_progress。已有完整 threadBinding 时，issue move 必",
+   "new": "\"確認允許開始後，只有未繫結且仍為未歸檔 todo 的議題才可在讀取程式碼、下載附件、分析或實施前，由當前本地控制器使用剛讀取的 version 移到 in_progress。已有完整 threadBinding 時，issue move ",
+   "replay": "\"確認允許開始後，隻有未繫結且仍為未歸檔 todo 的議題才可在讀取程式碼、下載附件、分析或實施前，由當前本機使控制器使用剛讀取的 version 移到 in_progress。已有完整 threadBinding 時，issue move",
+   "s2twp_bare": "\"確認允許開始後，只有未繫結且仍為未歸檔 todo 的議題才可在讀取程式碼、下載附件、分析或實施前，由當前本地控制器使用剛讀取的 version 移到 in_progress。已有完整 threadBinding 時，issue move ",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 113,
+   "old": "\"认领成功后，已有完整 threadBinding 时，只能使用其保存的 threadId 和 codexHostId 调用 Codex send_message_to_thread。send 成功后必须重新 issue get 一次，确认",
+   "new": "\"認領成功後，已有完整 threadBinding 時，只能使用其儲存的 threadId 和 codexHostId 呼叫 Codex send_message_to_thread。send 成功後必須重新 issue get 一次，確認",
+   "replay": "\"認領成功後，已有完整 threadBinding 時，隻能使用其儲存的 threadId 和 codexHostId 呼叫 Codex send_message_to_thread。send 成功後必須重新 issue get 一次，確認",
+   "s2twp_bare": "\"認領成功後，已有完整 threadBinding 時，只能使用其儲存的 threadId 和 codexHostId 呼叫 Codex send_message_to_thread。send 成功後必須重新 issue get 一次，確認",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 114,
+   "old": "\"确认旧会话 stale 后，必须先用 comment add 保存一条历史记录，并同时传 --thread-id、--binding-thread-id、--binding-codex-project-id、--binding-codex",
+   "new": "\"確認舊會話 stale 後，必須先用 comment add 儲存一條歷史記錄，並同時傳 --thread-id、--binding-thread-id、--binding-codex-project-id、--binding-codex",
+   "replay": "\"確認舊會話 stale 後，必須先用 comment add 儲存一條歷史記錄，並同時傳 --thread-id、--binding-thread-id、--binding-codex-project-id、--binding-codex",
+   "s2twp_bare": "\"確認舊會話 stale 後，必須先用 comment add 儲存一條歷史記錄，並同時傳 --thread-id、--binding-thread-id、--binding-codex-project-id、--binding-codex",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 115,
+   "old": "\"仅当 send_message_to_thread 成功，或 create_thread 成功返回远程 threadId，才视为远程 worker 已确认。未绑定议题在 create_thread 失败时，使用 comment add 记",
+   "new": "\"僅當 send_message_to_thread 成功，或 create_thread 成功返回遠端 threadId，才視為遠端 worker 已確認。未繫結議題在 create_thread 失敗時，使用 comment add 記",
+   "replay": "\"僅當 send_message_to_thread 成功，或 create_thread 成功返回遠端 threadId，才視為遠端 worker 已確認。未繫結議題在 create_thread 失敗時，使用 comment add 記",
+   "s2twp_bare": "\"僅當 send_message_to_thread 成功，或 create_thread 成功返回遠端 threadId，才視為遠端 worker 已確認。未繫結議題在 create_thread 失敗時，使用 comment add 記",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 116,
+   "old": "\"新建远程任务成功后，使用 ownedVersion 和显式 --if-version 再次移动到 in_progress；必须用完整 binding 参数保存 create_thread 返回的 threadId，以及 actualTar",
+   "new": "\"新建遠端任務成功後，使用 ownedVersion 和顯式 --if-version 再次移動到 in_progress；必須用完整 binding 引數儲存 create_thread 返回的 threadId，以及 actualTar",
+   "replay": "\"新建遠端任務成功後，使用 ownedVersion 和顯式 --if-version 再次移動到 in_progress；必須用完整 binding 引數儲存 create_thread 返回的 threadId，以及 actualTar",
+   "s2twp_bare": "\"新建遠端任務成功後，使用 ownedVersion 和顯式 --if-version 再次移動到 in_progress；必須用完整 binding 引數儲存 create_thread 返回的 threadId，以及 actualTar",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 117,
+   "old": "\"使用 Codex wait_threads 等待远程会话时，目标必须使用任务保存的 threadBinding.threadId 和 threadBinding.codexHostId。wait_threads 失败、远程会话明确需要用户",
+   "new": "\"使用 Codex wait_threads 等待遠端會話時，目標必須使用任務儲存的 threadBinding.threadId 和 threadBinding.codexHostId。wait_threads 失敗、遠端會話明確需要使用",
+   "replay": "\"使用 Codex wait_threads 等待遠端會話時，目標必須使用任務儲存的 threadBinding.threadId 和 threadBinding.codexHostId。wait_threads 失敗、遠端會話明確需要用者",
+   "s2twp_bare": "\"使用 Codex wait_threads 等待遠端會話時，目標必須使用任務儲存的 threadBinding.threadId 和 threadBinding.codexHostId。wait_threads 失敗、遠端會話明確需要使用",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 121,
+   "old": "`确认允许开始后，只有 threadId 和 threadBinding 都为空且仍为未归档 todo 的议题才可在读取代码、下载附件、分析或实施前认领。认领必须使用刚读取的 version 移到 in_progress，并显式传 --bi",
+   "new": "`確認允許開始後，只有 threadId 和 threadBinding 都為空且仍為未歸檔 todo 的議題才可在讀取程式碼、下載附件、分析或實施前認領。認領必須使用剛讀取的 version 移到 in_progress，並顯式傳 --b",
+   "replay": "`確認允許開始後，隻有 threadId 和 threadBinding 都為空且仍為未歸檔 todo 的議題才可在讀取程式碼、下載附件、分析或實施前認領。認領必須使用剛讀取的 version 移到 in_progress，並顯式傳 --b",
+   "s2twp_bare": "`確認允許開始後，只有 threadId 和 threadBinding 都為空且仍為未歸檔 todo 的議題才可在讀取程式碼、下載附件、分析或實施前認領。認領必須使用剛讀取的 version 移到 in_progress，並顯式傳 --b",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 123,
+   "old": "`若首次 issue get 返回完整 threadBinding，议题已绑定原会话：不要在当前自动化会话认领；只能使用保存的 threadId 和 codexHostId 调用 Codex send_message_to_thread。s",
+   "new": "`若首次 issue get 返回完整 threadBinding，議題已繫結原會話：不要在當前自動化會話認領；只能使用儲存的 threadId 和 codexHostId 呼叫 Codex send_message_to_thread。s",
+   "replay": "`若首次 issue get 返回完整 threadBinding，議題已繫結原會話：不要在當前自動化會話認領；隻能使用儲存的 threadId 和 codexHostId 呼叫 Codex send_message_to_thread。s",
+   "s2twp_bare": "`若首次 issue get 返回完整 threadBinding，議題已繫結原會話：不要在當前自動化會話認領；只能使用儲存的 threadId 和 codexHostId 呼叫 Codex send_message_to_thread。s",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 124,
+   "old": "\"若议题已绑定 branch 或 worktree，必须在该议题绑定的开发上下文执行，避免并行 Agent 修改同一工作目录。\",",
+   "new": "\"若議題已繫結 branch 或 worktree，必須在該議題繫結的開發上下文執行，避免並行 Agent 修改同一工作目錄。\",",
+   "replay": "\"若議題已繫結 branch 或 worktree，必須在該議題繫結的開發上下文執行，避免並行 Agent 修改同一工作錄。\",",
+   "s2twp_bare": "\"若議題已繫結 branch 或 worktree，必須在該議題繫結的開發上下文執行，避免並行 Agent 修改同一工作目錄。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 128,
+   "old": "`[$manage-taskboard](${request.skillPath}) e-taskboard 每 ${request.intervalMinutes} 分钟检查任务面板中的「${request.projectName}」项目",
+   "new": "`[$manage-taskboard](${request.skillPath}) e-taskboard 每 ${request.intervalMinutes} 分鐘檢查任務面板中的「${request.projectName}」專案",
+   "replay": "`[$manage-taskboard](${request.skillPath}) e-taskboard 每 ${request.intervalMinutes} 分鐘檢查任務面板中的「${request.projectName}」專案",
+   "s2twp_bare": "`[$manage-taskboard](${request.skillPath}) e-taskboard 每 ${request.intervalMinutes} 分鐘檢查任務面板中的「${request.projectName}」專案",
+   "reason": "其它"
+  },
+  {
+   "rel": "shared/taskboard-automation.mjs",
+   "ln": 132,
+   "old": "`本次处理或交接后，再次运行 ${taskctlCommand} issue list --project ${request.taskboardProjectId} --status todo --json。若没有 todo，直接结束；T",
+   "new": "`本次處理或交接後，再次執行 ${taskctlCommand} issue list --project ${request.taskboardProjectId} --status todo --json。若沒有 todo，直接結束；T",
+   "replay": "`本次處理或交接後，再次執行 ${taskctlCommand} issue list --project ${request.taskboardProjectId} --status todo --json。若沒有 todo，直接結束；T",
+   "s2twp_bare": "`本次處理或交接後，再次執行 ${taskctlCommand} issue list --project ${request.taskboardProjectId} --status todo --json。若沒有 todo，直接結束；T",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 977,
+   "old": ": text(\"无法读取 Codex 模型目录\", \"Could not load the Codex model catalog.\"));",
+   "new": ": text(\"無法讀取 Codex 模型目錄\", \"Could not load the Codex model catalog.\"));",
+   "replay": ": text(\"無法讀取 Codex 模型錄\", \"Could not load the Codex model catalog.\"));",
+   "s2twp_bare": ": text(\"無法讀取 Codex 模型目錄\", \"Could not load the Codex model catalog.\"));",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 1034,
+   "old": "return { unavailableReason: text(\"仅本地任务面板可用\", \"Available only on the local taskboard\") };",
+   "new": "return { unavailableReason: text(\"僅本地任務面板可用\", \"Available only on the local taskboard\") };",
+   "replay": "return { unavailableReason: text(\"僅本機使任務面板可用\", \"Available only on the local taskboard\") };",
+   "s2twp_bare": "return { unavailableReason: text(\"僅本地任務面板可用\", \"Available only on the local taskboard\") };",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 3123,
+   "old": "\"SSH 远程项目缺少精确工作目录映射。\",",
+   "new": "\"SSH 遠端專案缺少精確工作目錄對映。\",",
+   "replay": "\"SSH 遠端專案缺少精確工作錄對映。\",",
+   "s2twp_bare": "\"SSH 遠端專案缺少精確工作目錄對映。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 3620,
+   "old": "{text(\"项目文档\", \"Project Docs\")}",
+   "new": "{text(\"專案文件\", \"Project Docs\")}",
+   "replay": "{text(\"專案檔案\", \"Project Docs\")}",
+   "s2twp_bare": "{text(\"專案文件\", \"Project Docs\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 3667,
+   "old": "? { day: \"日视图\", week: \"周视图\", month: \"月视图\" }[value]",
+   "new": "? { day: \"日檢視\", week: \"周檢視\", month: \"月檢視\" }[value]",
+   "replay": "? { day: \"日檢視\", week: \"週檢視\", month: \"月檢視\" }[value]",
+   "s2twp_bare": "? { day: \"日檢視\", week: \"周檢視\", month: \"月檢視\" }[value]",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 3769,
+   "old": "\"让 Codex 检查当前项目目录对应的对话，并整理任务状态。\",",
+   "new": "\"讓 Codex 檢查當前專案目錄對應的對話，並整理任務狀態。\",",
+   "replay": "\"讓 Codex 檢查當前專案錄對應的對話，並整理任務狀態。\",",
+   "s2twp_bare": "\"讓 Codex 檢查當前專案目錄對應的對話，並整理任務狀態。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/App.tsx",
+   "ln": 3782,
+   "old": "\"只检查当前项目目录对应的 Codex 对话。请将其中已完成、处理中和待执行的任务整理并导入当前项目的 Taskboard。\",",
+   "new": "\"只檢查當前專案目錄對應的 Codex 對話。請將其中已完成、處理中和待執行的任務整理並匯入當前專案的 Taskboard。\",",
+   "replay": "\"隻檢查當前專案錄對應的 Codex 對話。請將其中已完成、處理中和待執行的任務整理並匯入當前專案的 Taskboard。\",",
+   "s2twp_bare": "\"只檢查當前專案目錄對應的 Codex 對話。請將其中已完成、處理中和待執行的任務整理並匯入當前專案的 Taskboard。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/AiChat.tsx",
+   "ln": 257,
+   "old": "\"danger-full-access\": [\"不受限制地访问互联网和您电脑上的任何文件\", \"Access the internet and any file on your computer without restrictions\"]",
+   "new": "\"danger-full-access\": [\"不受限制地訪問網際網路和您電腦上的任何檔案\", \"Access the internet and any file on your computer without restrictions\"",
+   "replay": "\"danger-full-access\": [\"不受限制機使訪問網際網路和您電腦上的任何檔案\", \"Access the internet and any file on your computer without restrictions",
+   "s2twp_bare": "\"danger-full-access\": [\"不受限制地訪問網際網路和您電腦上的任何檔案\", \"Access the internet and any file on your computer without restrictions\"",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/AiChat.tsx",
+   "ln": 2013,
+   "old": "`删除本地对话“${thread.title}”？`,",
+   "new": "`刪除本地對話“${thread.title}”？`,",
+   "replay": "`刪除本機使對話“${thread.title}”？`,",
+   "s2twp_bare": "`刪除本地對話“${thread.title}”？`,",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/AiChat.tsx",
+   "ln": 2858,
+   "old": "title={text(\"删除本地记录\", \"Delete local record\")}",
+   "new": "title={text(\"刪除本地記錄\", \"Delete local record\")}",
+   "replay": "title={text(\"刪除本機使記錄\", \"Delete local record\")}",
+   "s2twp_bare": "title={text(\"刪除本地記錄\", \"Delete local record\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/AiChat.tsx",
+   "ln": 2866,
+   "old": "<p>{text(\"还没有本地对话\", \"No local chats yet\")}</p>",
+   "new": "<p>{text(\"還沒有本地對話\", \"No local chats yet\")}</p>",
+   "replay": "<p>{text(\"還沒有本機使對話\", \"No local chats yet\")}</p>",
+   "s2twp_bare": "<p>{text(\"還沒有本地對話\", \"No local chats yet\")}</p>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/AiChat.tsx",
+   "ln": 3110,
+   "old": "{disabled && <em>{text(\"当前客户端未接入执行\", \"No client handler available\")}</em>}",
+   "new": "{disabled && <em>{text(\"當前客戶端未接入執行\", \"No client handler available\")}</em>}",
+   "replay": "{disabled && <em>{text(\"當前客者端未接入執行\", \"No client handler available\")}</em>}",
+   "s2twp_bare": "{disabled && <em>{text(\"當前客戶端未接入執行\", \"No client handler available\")}</em>}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/AiChat.tsx",
+   "ln": 3349,
+   "old": "\"本次消息允许 Codex 访问工作区之外的文件和命令。确认只对本次发送生效。\",",
+   "new": "\"本次訊息允許 Codex 訪問工作區之外的檔案和命令。確認只對本次傳送生效。\",",
+   "replay": "\"本次訊息允許 Codex 訪問工作區之外的檔案和命令。確認隻對本次傳送生效。\",",
+   "s2twp_bare": "\"本次訊息允許 Codex 訪問工作區之外的檔案和命令。確認只對本次傳送生效。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/BoardCardDisplayMenu.tsx",
+   "ln": 208,
+   "old": "<span>{text(\"创建时间\", \"Creation date\")}</span>",
+   "new": "<span>{text(\"建立時間\", \"Creation date\")}</span>",
+   "replay": "<span>{text(\"建立立時間\", \"Creation date\")}</span>",
+   "s2twp_bare": "<span>{text(\"建立時間\", \"Creation date\")}</span>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/BoardCardDisplayMenu.tsx",
+   "ln": 213,
+   "old": "aria-label={text(\"显示创建时间\", \"Show creation date\")}",
+   "new": "aria-label={text(\"顯示建立時間\", \"Show creation date\")}",
+   "replay": "aria-label={text(\"顯示建立立時間\", \"Show creation date\")}",
+   "s2twp_bare": "aria-label={text(\"顯示建立時間\", \"Show creation date\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/GanttView.tsx",
+   "ln": 524,
+   "old": ": text(\"创建议题后，可在这里安排时间线\", \"Create an issue to schedule it on the timeline\")}</span>",
+   "new": ": text(\"建立議題後，可在這裡安排時間線\", \"Create an issue to schedule it on the timeline\")}</span>",
+   "replay": ": text(\"建立立議題後，可在這裡安排時間線\", \"Create an issue to schedule it on the timeline\")}</span>",
+   "s2twp_bare": ": text(\"建立議題後，可在這裡安排時間線\", \"Create an issue to schedule it on the timeline\")}</span>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/JiraConnectionDialog.tsx",
+   "ln": 102,
+   "old": "<span>{text(\"用户名 / Email\", \"Username / Email\")}</span>",
+   "new": "<span>{text(\"使用者名稱 / Email\", \"Username / Email\")}</span>",
+   "replay": "<span>{text(\"用者名 / Email\", \"Username / Email\")}</span>",
+   "s2twp_bare": "<span>{text(\"使用者名稱 / Email\", \"Username / Email\")}</span>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/JiraConnectionDialog.tsx",
+   "ln": 107,
+   "old": "placeholder={connection?.configured ? text(\"留空则保持不变\", \"Leave blank to keep unchanged\") : \"\"}",
+   "new": "placeholder={connection?.configured ? text(\"留空則保持不變\", \"Leave blank to keep unchanged\") : \"\"}",
+   "replay": "placeholder={connection?.configured ? text(\"留空則儲援不變\", \"Leave blank to keep unchanged\") : \"\"}",
+   "s2twp_bare": "placeholder={connection?.configured ? text(\"留空則保持不變\", \"Leave blank to keep unchanged\") : \"\"}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/JiraConnectionDialog.tsx",
+   "ln": 119,
+   "old": "placeholder={connection?.configured ? text(\"留空则保持不变\", \"Leave blank to keep unchanged\") : \"\"}",
+   "new": "placeholder={connection?.configured ? text(\"留空則保持不變\", \"Leave blank to keep unchanged\") : \"\"}",
+   "replay": "placeholder={connection?.configured ? text(\"留空則儲援不變\", \"Leave blank to keep unchanged\") : \"\"}",
+   "s2twp_bare": "placeholder={connection?.configured ? text(\"留空則保持不變\", \"Leave blank to keep unchanged\") : \"\"}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/ProjectReadmeView.tsx",
+   "ln": 129,
+   "old": "\"项目文档已被其他协作者或 Agent 更新，请刷新后重试。\",",
+   "new": "\"專案文件已被其他協作者或 Agent 更新，請重新整理後重試。\",",
+   "replay": "\"專案檔案已被其他協作者或 Agent 更新，請重新後重試。\",",
+   "s2twp_bare": "\"專案文件已被其他協作者或 Agent 更新，請重新整理後重試。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/ProjectReadmeView.tsx",
+   "ln": 146,
+   "old": "<p>{text(\"正在加载项目文档…\", \"Loading Project Docs…\")}</p>",
+   "new": "<p>{text(\"正在載入專案文件…\", \"Loading Project Docs…\")}</p>",
+   "replay": "<p>{text(\"正在載入專案檔案…\", \"Loading Project Docs…\")}</p>",
+   "s2twp_bare": "<p>{text(\"正在載入專案文件…\", \"Loading Project Docs…\")}</p>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/ProjectReadmeView.tsx",
+   "ln": 216,
+   "old": "ariaLabel={text(\"项目文档\", \"Project Docs\")}",
+   "new": "ariaLabel={text(\"專案文件\", \"Project Docs\")}",
+   "replay": "ariaLabel={text(\"專案檔案\", \"Project Docs\")}",
+   "s2twp_bare": "ariaLabel={text(\"專案文件\", \"Project Docs\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/ProjectReadmeView.tsx",
+   "ln": 234,
+   "old": "aria-label={text(\"编辑项目文档\", \"Edit Project Docs\")}",
+   "new": "aria-label={text(\"編輯專案文件\", \"Edit Project Docs\")}",
+   "replay": "aria-label={text(\"編輯專案檔案\", \"Edit Project Docs\")}",
+   "s2twp_bare": "aria-label={text(\"編輯專案文件\", \"Edit Project Docs\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 152,
+   "old": "\"该议题已在其他位置更新，请刷新后重试。\",",
+   "new": "\"該議題已在其他位置更新，請重新整理後重試。\",",
+   "replay": "\"該議題已在其他位置更新，請重新後重試。\",",
+   "s2twp_bare": "\"該議題已在其他位置更新，請重新整理後重試。\",",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 236,
+   "old": "recurrence: [\"重复\", \"recurrence\"],",
+   "new": "recurrence: [\"重複\", \"recurrence\"],",
+   "replay": "recurrence: [\"重復\", \"recurrence\"],",
+   "s2twp_bare": "recurrence: [\"重複\", \"recurrence\"],",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 1312,
+   "old": "{text(\" 创建了此议题\", \" created this issue\")}",
+   "new": "{text(\" 建立了此議題\", \" created this issue\")}",
+   "replay": "{text(\" 建立瞭此議題\", \" created this issue\")}",
+   "s2twp_bare": "{text(\" 建立了此議題\", \" created this issue\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 1358,
+   "old": "<>{text(\"添加了 \", \"added \")}<span className=\"activity-change-value\">{afterValue}</span></>",
+   "new": "<>{text(\"新增了 \", \"added \")}<span className=\"activity-change-value\">{afterValue}</span></>",
+   "replay": "<>{text(\"新增瞭 \", \"added \")}<span className=\"activity-change-value\">{afterValue}</span></>",
+   "s2twp_bare": "<>{text(\"新增了 \", \"added \")}<span className=\"activity-change-value\">{afterValue}</span></>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 1881,
+   "old": "<span className=\"detail-property-label\">{text(\"重复\", \"Recurrence\")}</span>",
+   "new": "<span className=\"detail-property-label\">{text(\"重複\", \"Recurrence\")}</span>",
+   "replay": "<span className=\"detail-property-label\">{text(\"重復\", \"Recurrence\")}</span>",
+   "s2twp_bare": "<span className=\"detail-property-label\">{text(\"重複\", \"Recurrence\")}</span>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 1885,
+   "old": "{ value: \"\", label: text(\"不重复\", \"Does not repeat\"), icon: <RecurrenceIcon color=\"currentColor\" size={14} /> },",
+   "new": "{ value: \"\", label: text(\"不重複\", \"Does not repeat\"), icon: <RecurrenceIcon color=\"currentColor\" size={14} /> },",
+   "replay": "{ value: \"\", label: text(\"不重復\", \"Does not repeat\"), icon: <RecurrenceIcon color=\"currentColor\" size={14} /> },",
+   "s2twp_bare": "{ value: \"\", label: text(\"不重複\", \"Does not repeat\"), icon: <RecurrenceIcon color=\"currentColor\" size={14} /> },",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskDetail.tsx",
+   "ln": 1895,
+   "old": "ariaLabel={text(\"重复\", \"Recurrence\")}",
+   "new": "ariaLabel={text(\"重複\", \"Recurrence\")}",
+   "replay": "ariaLabel={text(\"重復\", \"Recurrence\")}",
+   "s2twp_bare": "ariaLabel={text(\"重複\", \"Recurrence\")}",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskEditor.tsx",
+   "ln": 699,
+   "old": "<button type=\"button\" onClick={() => setMenu(\"recurrence\")}><span><RecurrenceIcon color=\"currentColor\" /></span><strong>",
+   "new": "<button type=\"button\" onClick={() => setMenu(\"recurrence\")}><span><RecurrenceIcon color=\"currentColor\" /></span><strong>",
+   "replay": "<button type=\"button\" onClick={() => setMenu(\"recurrence\")}><span><RecurrenceIcon color=\"currentColor\" /></span><strong>",
+   "s2twp_bare": "<button type=\"button\" onClick={() => setMenu(\"recurrence\")}><span><RecurrenceIcon color=\"currentColor\" /></span><strong>",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskEditor.tsx",
+   "ln": 730,
+   "old": "<button className=\"recurrence-save\" type=\"button\" onClick={() => { if (!dueDate) setDueDate(dateFromNow(7)); if (!recurr",
+   "new": "<button className=\"recurrence-save\" type=\"button\" onClick={() => { if (!dueDate) setDueDate(dateFromNow(7)); if (!recurr",
+   "replay": "<button className=\"recurrence-save\" type=\"button\" onClick={() => { if (!dueDate) setDueDate(dateFromNow(7)); if (!recurr",
+   "s2twp_bare": "<button className=\"recurrence-save\" type=\"button\" onClick={() => { if (!dueDate) setDueDate(dateFromNow(7)); if (!recurr",
+   "reason": "其它"
+  },
+  {
+   "rel": "web/src/components/TaskEditor.tsx",
+   "ln": 731,
+   "old": "{recurrence && <button className=\"destructive-menu-row\" type=\"button\" onClick={() => { setRecurrence(null); setMenu(null",
+   "new": "{recurrence && <button className=\"destructive-menu-row\" type=\"button\" onClick={() => { setRecurrence(null); setMenu(null",
+   "replay": "{recurrence && <button className=\"destructive-menu-row\" type=\"button\" onClick={() => { setRecurrence(null); setMenu(null",
+   "s2twp_bare": "{recurrence && <button className=\"destructive-menu-row\" type=\"button\" onClick={() => { setRecurrence(null); setMenu(null",
+   "reason": "其它"
+  }
+ ],
+ "added_lines": 0
+}

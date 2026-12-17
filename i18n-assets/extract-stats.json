@@ -1,0 +1,152 @@
+{
+ "changed_files": 37,
+ "changed_file_list": [
+  "integrations/deepseek-harness/client.js",
+  "raw_create.json",
+  "raw_list.json",
+  "server/app.mjs",
+  "server/database.mjs",
+  "server/jira-config.mjs",
+  "server/jira-integration.mjs",
+  "server/project-summary.mjs",
+  "shared/domain.mjs",
+  "shared/task-records.mjs",
+  "shared/taskboard-automation.mjs",
+  "web/src/App.tsx",
+  "web/src/api.ts",
+  "web/src/components/AiChat.tsx",
+  "web/src/components/BoardCardDisplayMenu.tsx",
+  "web/src/components/BoardColumn.tsx",
+  "web/src/components/ComposerCompletionMenu.tsx",
+  "web/src/components/DashboardView.tsx",
+  "web/src/components/DescriptionDocument.tsx",
+  "web/src/components/GanttView.tsx",
+  "web/src/components/InlineMediaComposer.tsx",
+  "web/src/components/IssueListView.tsx",
+  "web/src/components/IssueRelations.tsx",
+  "web/src/components/JiraConnectionDialog.tsx",
+  "web/src/components/LabelPicker.tsx",
+  "web/src/components/MarkdownDocument.tsx",
+  "web/src/components/OtherTasksPanel.tsx",
+  "web/src/components/ProjectAutomationMenu.tsx",
+  "web/src/components/ProjectReadmeView.tsx",
+  "web/src/components/TaskCard.tsx",
+  "web/src/components/TaskContextMenu.tsx",
+  "web/src/components/TaskConversationMenu.tsx",
+  "web/src/components/TaskDetail.tsx",
+  "web/src/components/TaskEditor.tsx",
+  "web/src/components/TaskFilterMenu.tsx",
+  "web/src/i18n.tsx",
+  "web/src/labels.ts"
+ ],
+ "diff_line_pairs": 705,
+ "mapping_entries": 473,
+ "added_lines_total": 0,
+ "added_lines_with_cjk": 0,
+ "removed_lines_total": 0,
+ "removed_lines_with_cjk": 0,
+ "top20": [
+  {
+   "s": "议题",
+   "t": "議題",
+   "n": 49
+  },
+  {
+   "s": "务",
+   "t": "務",
+   "n": 47
+  },
+  {
+   "s": "当",
+   "t": "當",
+   "n": 42
+  },
+  {
+   "s": "项目",
+   "t": "專案",
+   "n": 42
+  },
+  {
+   "s": "动",
+   "t": "動",
+   "n": 40
+  },
+  {
+   "s": "请",
+   "t": "請",
+   "n": 34
+  },
+  {
+   "s": "后",
+   "t": "後",
+   "n": 31
+  },
+  {
+   "s": "删",
+   "t": "刪",
+   "n": 30
+  },
+  {
+   "s": "无",
+   "t": "無",
+   "n": 28
+  },
+  {
+   "s": "为",
+   "t": "為",
+   "n": 27
+  },
+  {
+   "s": "没",
+   "t": "沒",
+   "n": 27
+  },
+  {
+   "s": "读",
+   "t": "讀",
+   "n": 26
+  },
+  {
+   "s": "对话",
+   "t": "對話",
+   "n": 24
+  },
+  {
+   "s": "状态",
+   "t": "狀態",
+   "n": 22
+  },
+  {
+   "s": "归档",
+   "t": "歸檔",
+   "n": 20
+  },
+  {
+   "s": "试",
+   "t": "試",
+   "n": 20
+  },
+  {
+   "s": "须",
+   "t": "須",
+   "n": 20
+  },
+  {
+   "s": "个",
+   "t": "個",
+   "n": 19
+  },
+  {
+   "s": "添加",
+   "t": "新增",
+   "n": 19
+  },
+  {
+   "s": "保",
+   "t": "儲",
+   "n": 18
+  }
+ ],
+ "added_cjk_sample": [],
+ "removed_cjk_sample": []
+}

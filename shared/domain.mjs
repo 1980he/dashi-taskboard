@@ -19,7 +19,7 @@ export const DEFAULT_LABEL_NAMES = [
   "for-claude",
   "hold",
   "no-auto-claim",
-  "改进",
+  "改進",
   "phase-1",
   "phase-2",
   "phase-3",
